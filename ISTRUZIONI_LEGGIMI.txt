@@ -1,0 +1,10 @@
+CARICAMENTO CORRETTO DA TELEFONO
+
+1) Cancella TUTTO quello che c'è ora nel repository.
+2) Estrai questo ZIP.
+3) Carica TUTTI i file che trovi dentro questa cartella, non la cartella intera.
+4) index.html deve stare insieme alle foto, al video e a style.css nello stesso punto.
+5) Fai Commit changes.
+6) Aspetta 2 minuti e apri il sito in una scheda privata.
+
+Questa versione ha CSS e JavaScript anche dentro index.html, quindi non deve uscire senza stile.
